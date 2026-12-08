@@ -1086,7 +1086,7 @@ function normalizeTemplateImages(doc: Document) {
       return;
     }
     if (src.includes("heatpump")) {
-      image.src = heatPumpProductImageUrls.ecoGenica;
+      image.src = heatPumpProductImageUrls.neoPower;
       image.alt = "Heat Pump Hot Water System";
       return;
     }

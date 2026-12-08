@@ -346,6 +346,29 @@
     background: var(--green-bright); border-radius: 50%;
   }
 
+  /* ============ PRODUCT RANGE PAGE ============ */
+  .range-lede { font-size: 9.5pt; line-height: 1.55; color: var(--light-ink-mute); margin-bottom: 5mm; max-width: 165mm; }
+  .range-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 5mm; }
+  .range-card {
+    background: var(--light-bg); border: 1px solid var(--light-border); border-radius: 12px;
+    padding: 4mm; display: flex; flex-direction: column;
+  }
+  .range-card .range-img {
+    background: linear-gradient(180deg, #f0f7f3 0%, #e6f0ea 100%);
+    border-radius: 10px; height: 52mm; padding: 3mm; margin-bottom: 3mm;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .range-card .range-img img { max-height: 100%; max-width: 100%; object-fit: contain; }
+  .range-card .rtag { font-size: 6.5pt; color: var(--green); font-weight: 700; letter-spacing: 0.16em; margin-bottom: 1mm; }
+  .range-card .rname { font-size: 13pt; font-weight: 800; color: var(--light-ink); letter-spacing: -0.01em; }
+  .range-card .rcap { font-size: 18pt; font-weight: 800; color: var(--green); margin: 1mm 0 3mm; }
+  .range-card .rcap small { font-size: 9pt; font-weight: 600; color: var(--light-ink-mute); margin-left: 1mm; }
+  .range-card .rrow { display: flex; justify-content: space-between; gap: 2mm; font-size: 8pt; padding: 1.4mm 0; border-top: 1px dashed #d8ece0; }
+  .range-card .rrow .k { color: var(--light-ink-mute); }
+  .range-card .rrow .v { color: var(--light-ink); font-weight: 700; text-align: right; }
+  .range-specs { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8mm; }
+  .range-note { font-size: 7pt; color: var(--light-ink-mute); margin-top: 3mm; line-height: 1.4; }
+
   /* ============ INSTALLATION TIMELINE ============ */
   .timeline { position: relative; padding-left: 20mm; }
   .timeline::before {
@@ -693,19 +716,20 @@
     <div class="toc-item"><div class="toc-num">04</div><div class="toc-text"><div class="ttl">Why VEU &amp; Eligibility</div><div class="desc">Program benefits &amp; savings</div></div><div class="toc-pg">P. 04</div></div>
     <div class="toc-item"><div class="toc-num">06</div><div class="toc-text"><div class="ttl">Scope of Work</div><div class="desc">Detailed deliverables</div></div><div class="toc-pg">P. 06</div></div>
     <div class="toc-item"><div class="toc-num">07</div><div class="toc-text"><div class="ttl">The Technology</div><div class="desc">How heat pump hot water works</div></div><div class="toc-pg">P. 07</div></div>
-    <div class="toc-item"><div class="toc-num">08</div><div class="toc-text"><div class="ttl">Installation Process</div><div class="desc">Step-by-step timeline</div></div><div class="toc-pg">P. 08</div></div>
-    <div class="toc-item"><div class="toc-num">09</div><div class="toc-text"><div class="ttl">Quotation &amp; Pricing</div><div class="desc">Itemised cost breakdown</div></div><div class="toc-pg">P. 09</div></div>
-    <div class="toc-item"><div class="toc-num">10</div><div class="toc-text"><div class="ttl">Payment Terms</div><div class="desc">Schedule &amp; methods</div></div><div class="toc-pg">P. 10</div></div>
-    <div class="toc-item"><div class="toc-num">11</div><div class="toc-text"><div class="ttl">Warranty &amp; Guarantees</div><div class="desc">Workmanship &amp; product coverage</div></div><div class="toc-pg">P. 11</div></div>
-    <div class="toc-item"><div class="toc-num">12</div><div class="toc-text"><div class="ttl">Customer Support &amp; Sign-off</div><div class="desc">Complaints + customer authorisation</div></div><div class="toc-pg">P. 12</div></div>
-    <div class="toc-item"><div class="toc-num">13</div><div class="toc-text"><div class="ttl">Terms &amp; Conditions I</div><div class="desc">Clauses 1–8</div></div><div class="toc-pg">P. 13</div></div>
-    <div class="toc-item"><div class="toc-num">14</div><div class="toc-text"><div class="ttl">Terms &amp; Conditions II</div><div class="desc">Clauses 9–17</div></div><div class="toc-pg">P. 14</div></div>
-    <div class="toc-item" style="grid-column: 1 / -1;"><div class="toc-num">15</div><div class="toc-text"><div class="ttl">Thank You &amp; Contact</div><div class="desc">Next steps &amp; reach out</div></div><div class="toc-pg">P. 15</div></div>
+    <div class="toc-item"><div class="toc-num">08</div><div class="toc-text"><div class="ttl">Our Heat Pump Range</div><div class="desc">Neopower 210L · 270L · 320L models</div></div><div class="toc-pg">P. 08</div></div>
+    <div class="toc-item"><div class="toc-num">09</div><div class="toc-text"><div class="ttl">Installation Process</div><div class="desc">Step-by-step timeline</div></div><div class="toc-pg">P. 09</div></div>
+    <div class="toc-item"><div class="toc-num">10</div><div class="toc-text"><div class="ttl">Quotation &amp; Pricing</div><div class="desc">Itemised cost breakdown</div></div><div class="toc-pg">P. 10</div></div>
+    <div class="toc-item"><div class="toc-num">11</div><div class="toc-text"><div class="ttl">Payment Terms</div><div class="desc">Schedule &amp; methods</div></div><div class="toc-pg">P. 11</div></div>
+    <div class="toc-item"><div class="toc-num">12</div><div class="toc-text"><div class="ttl">Warranty &amp; Guarantees</div><div class="desc">Workmanship &amp; product coverage</div></div><div class="toc-pg">P. 12</div></div>
+    <div class="toc-item"><div class="toc-num">13</div><div class="toc-text"><div class="ttl">Customer Support &amp; Sign-off</div><div class="desc">Complaints + customer authorisation</div></div><div class="toc-pg">P. 13</div></div>
+    <div class="toc-item"><div class="toc-num">14</div><div class="toc-text"><div class="ttl">Terms &amp; Conditions I</div><div class="desc">Clauses 1–8</div></div><div class="toc-pg">P. 14</div></div>
+    <div class="toc-item"><div class="toc-num">15</div><div class="toc-text"><div class="ttl">Terms &amp; Conditions II</div><div class="desc">Clauses 9–17</div></div><div class="toc-pg">P. 15</div></div>
+    <div class="toc-item"><div class="toc-num">16</div><div class="toc-text"><div class="ttl">Thank You &amp; Contact</div><div class="desc">Next steps &amp; reach out</div></div><div class="toc-pg">P. 16</div></div>
   </div>
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Hot Water System Upgrade</span>
-    <span>02 / 15</span>
+    <span>02 / 16</span>
   </div>
 </section>
 
@@ -793,7 +817,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · About Us</span>
-    <span>03 / 15</span>
+    <span>03 / 16</span>
   </div>
 </section>
 
@@ -862,7 +886,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · VEU Program Benefits</span>
-    <span>04 / 15</span>
+    <span>04 / 16</span>
   </div>
 </section>
 
@@ -920,7 +944,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · System Options</span>
-    <span>05 / 15</span>
+    <span>05 / 16</span>
   </div>
 </section>
 
@@ -986,7 +1010,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Scope of Work</span>
-    <span>06 / 15</span>
+    <span>06 / 16</span>
   </div>
 </section>
 
@@ -998,10 +1022,7 @@
   <div class="section-title">How Heat Pump <span class="accent">Hot Water Works</span></div>
   <div class="section-divider"></div>
 
-  <div class="specs-hero">
-    <div class="product-img">
-      <img src="assets/heatpump_unit.png" alt="Heat Pump Hot Water System">
-    </div>
+  <div class="specs-hero" style="grid-template-columns: 1fr;">
     <div class="info">
       <div class="ptag">VEU ACTIVITY 36 · APPROVED TECHNOLOGY</div>
       <div class="pname">Heat Pump Hot Water</div>
@@ -1062,7 +1083,85 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · The Technology</span>
-    <span>07 / 15</span>
+    <span>07 / 16</span>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- PAGE 7B: NEOPOWER HEAT PUMP RANGE -->
+<!-- ============================================================ -->
+<section class="page light">
+  <div class="section-label">OUR HOT WATER RANGE</div>
+  <div class="section-title">Neopower DC Inverter <span class="accent">Heat Pump Range</span></div>
+  <div class="section-divider"></div>
+
+  <p class="range-lede">
+    Three tank sizes, one high-efficiency platform. Every Neopower model uses the same DC inverter
+    compressor, natural R290 refrigerant and 5.4 COP — choose the capacity that suits your household.
+  </p>
+
+  <div class="range-grid">
+    <div class="range-card">
+      <div class="range-img"><img src="assets/heatpump_neopower.png" alt="Neopower NA43-210B"></div>
+      <div class="rtag">NEOPOWER</div>
+      <div class="rname">NA43-210B</div>
+      <div class="rcap">210<small>Litres</small></div>
+      <div class="rrow"><span class="k">Unpacked Height</span><span class="v">1,650 mm</span></div>
+      <div class="rrow"><span class="k">Indoor Min. Room Volume</span><span class="v">35 m³</span></div>
+    </div>
+    <div class="range-card">
+      <div class="range-img"><img src="assets/heatpump_neopower.png" alt="Neopower NA44-270B"></div>
+      <div class="rtag">NEOPOWER</div>
+      <div class="rname">NA44-270B</div>
+      <div class="rcap">270<small>Litres</small></div>
+      <div class="rrow"><span class="k">Unpacked Height</span><span class="v">1,870 mm</span></div>
+      <div class="rrow"><span class="k">Indoor Min. Room Volume</span><span class="v">55 m³</span></div>
+    </div>
+    <div class="range-card">
+      <div class="range-img"><img src="assets/heatpump_neopower.png" alt="Neopower NA45-320B"></div>
+      <div class="rtag">NEOPOWER</div>
+      <div class="rname">NA45-320B</div>
+      <div class="rcap">320<small>Litres</small></div>
+      <div class="rrow"><span class="k">Unpacked Height</span><span class="v">2,090 mm</span></div>
+      <div class="rrow"><span class="k">Indoor Min. Room Volume</span><span class="v">75 m³</span></div>
+    </div>
+  </div>
+
+  <div class="spec-table-wrap">
+    <div class="hdr">COMMON SPECIFICATIONS · ALL MODELS</div>
+    <div class="range-specs">
+      <table class="spec-table">
+        <tr><td>Rated Heating Capacity</td><td>3 kW</td></tr>
+        <tr><td>Rated Input Power</td><td>0.556 kW</td></tr>
+        <tr><td>COP (at 20°C/15°C)</td><td>5.4</td></tr>
+        <tr><td>Power Supply</td><td>220–240V~ / 50Hz</td></tr>
+        <tr><td>Recommended Circuit Breaker</td><td>10A Dedicated</td></tr>
+        <tr><td>Compressor Type</td><td>DC Inverter</td></tr>
+        <tr><td>Refrigerant</td><td>R290 (Propane)</td></tr>
+        <tr><td>Back-up E-Heater</td><td>1.6 kW</td></tr>
+        <tr><td>Operating Temperature Range</td><td>−7°C to +46°C</td></tr>
+      </table>
+      <table class="spec-table">
+        <tr><td>Operating Modes</td><td>Standard / Eco / Hybrid / Sterilization</td></tr>
+        <tr><td>Sterilization Mode</td><td>60°C – 70°C</td></tr>
+        <tr><td>PTR Valve Rating</td><td>850 kPa</td></tr>
+        <tr><td>ECV Recommended</td><td>≤ 700 kPa</td></tr>
+        <tr><td>Wi-Fi Control</td><td>Smart Life App</td></tr>
+        <tr><td>Warranty — Tank</td><td>7 Years</td></tr>
+        <tr><td>Warranty — Other Components</td><td>5 Years</td></tr>
+        <tr><td>Installation</td><td>Outdoor (or indoor with ventilation)</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <p class="range-note">
+    Specifications sourced from the Neopower DC Inverter Hot Water Heat Pump Instruction &amp; Operation
+    Manual for models NA43-210B, NA44-270B and NA45-320B. Final model confirmed at site assessment.
+  </p>
+
+  <div class="footer-bar">
+    <span><span class="brand">SavePlanet</span> · Our Range</span>
+    <span>08 / 16</span>
   </div>
 </section>
 
@@ -1147,7 +1246,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Installation Process</span>
-    <span>08 / 15</span>
+    <span>09 / 16</span>
   </div>
 </section>
 
@@ -1226,7 +1325,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Quotation</span>
-    <span>09 / 15</span>
+    <span>10 / 16</span>
   </div>
 </section>
 
@@ -1314,7 +1413,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Payment Terms</span>
-    <span>10 / 15</span>
+    <span>11 / 16</span>
   </div>
 </section>
 
@@ -1375,7 +1474,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Warranty &amp; Guarantees</span>
-    <span>11 / 15</span>
+    <span>12 / 16</span>
   </div>
 </section>
 
@@ -1438,7 +1537,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Customer Support &amp; Sign-Off</span>
-    <span>12 / 15</span>
+    <span>13 / 16</span>
   </div>
 </section>
 
@@ -1501,7 +1600,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Terms &amp; Conditions (Part 1)</span>
-    <span>13 / 15</span>
+    <span>14 / 16</span>
   </div>
 </section>
 
@@ -1569,7 +1668,7 @@
 
   <div class="footer-bar">
     <span><span class="brand">SavePlanet</span> · Terms &amp; Conditions (Part 2)</span>
-    <span>14 / 15</span>
+    <span>15 / 16</span>
   </div>
 </section>
 
